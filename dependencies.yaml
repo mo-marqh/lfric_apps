@@ -30,8 +30,9 @@ lfric_apps:
     ref:
 
 lfric_core:
-    source: git@github.com:MetOffice/lfric_core.git
-    ref: a020f348c41778dd4989e389592c4529a413cb87
+    source: git@github.com:mo-marqh/lfric_core.git
+    ref: main-xios3adopt-rebase
+
 moci:
     source: https://github.com/harry-shepherd/moci.git
     ref: 41ac5ea5c231100b72c24c067b63586b2c83ccba
