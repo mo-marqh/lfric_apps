@@ -28,8 +28,8 @@
 {% set ex1a_coupled_cce = 'module unload xios || true ; ' ~
                           'module load cray-hdf5-parallel ; ' ~
                           'module load cray-netcdf-hdf5parallel ; ' ~
-                          'module use /data/users/harry.shepherd/MODULES_X3_UPGRADE/modules; ' ~
-                          'module load GC6-PrgEnv/gc6_bugfix_x3041_20261022/xios_3.0.4.1_module_fix_20261022_08b56cd.lua ; ' ~
+                          'module use /data/users/moci/modules_ngms/modules; ' ~
+                          'module load GC6-PrgEnv/2026-12-cpe23.05-mpich8.1.27/xios_3.0.7.2_gc6_modules_12d3edd.lua ; ' ~
                           'module load scitools' %}
 
 
